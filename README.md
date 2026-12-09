@@ -2,6 +2,10 @@
 
 CliDemy is a child-friendly educational website concept built around playful visual storytelling. It introduces young learners to topics such as nature, clean energy and electric vehicles through themed learning sections, characters and episode lists.
 
+## 🌐 Live
+
+[https://clidemy-redesign-gules.vercel.app/](https://clidemy-redesign-gules.vercel.app/)
+
 ## Highlights
 
 - **Responsive landing page** with a navigation bar, hero section and footer.
