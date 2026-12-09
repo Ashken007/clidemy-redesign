@@ -1,75 +1,83 @@
-# React + TypeScript + Vite
+# CliDemy – Educational Website Redesign
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CliDemy is a child-friendly educational website concept built around playful visual storytelling. It introduces young learners to topics such as nature, clean energy and electric vehicles through themed learning sections, characters and episode lists.
 
-Currently, two official plugins are available:
+## Highlights
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Responsive landing page** with a navigation bar, hero section and footer.
+- **Learning Worlds** featuring Microbes Forest, Solar City, EV Street and Shorts Universe. Selecting a world opens an information modal.
+- **Learning characters** introducing Riya, the curious explorer, and Dr. Root, the science guide.
+- **Story series** for Microbes Forest, Solar City and EV Street, with episode lists shown in a modal.
+- **Shorts Universe** promotional section for bite-sized learning content.
+- **Parent Zone** describing the site's learning approach and child-friendly content goals.
+- Smooth section navigation and animated page elements.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- TypeScript
+- Vite
+- Framer Motion
+- Lucide React
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Prerequisites
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- Node.js (compatible with the installed Vite version)
+- npm
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Installation
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone https://github.com/Ashken007/clidemy-redesign.git
+cd clidemy-redesign
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Open the local URL printed by Vite in your terminal.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Available Scripts
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Run TypeScript project builds and create the production bundle |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
 
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── Navbar.tsx
+│   ├── Hero.tsx
+│   ├── LearningWorlds.tsx
+│   ├── Characters.tsx
+│   ├── Stories.tsx
+│   ├── ParentZone.tsx
+│   └── Footer.tsx
+├── utils/
+│   └── scroll.ts
+├── App.tsx
+├── App.css
+├── index.css
+└── main.tsx
+
+public/
+├── favicon.svg
+├── icons.svg
+└── videos/
 ```
+
+## Notes
+
+This repository contains a frontend website. The learning-world and story interactions currently present informational modals and episode lists; the source does not implement a learning-management backend, user accounts, progress tracking or episode video playback.
+
+The hero section references a background video at `/videos/hero-video.mp4`. Ensure that this asset is present in `public/videos/` for the video background to display.
+
+## License
+
+No license file is currently included in this repository.
